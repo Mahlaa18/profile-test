@@ -1,0 +1,92 @@
+body {
+    position: relative;
+    min-height: 100vh;
+    background-image: url(wickedbackground.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    text-shadow: 0.4rem 0.7rem 1rem rgba(248, 247, 247, 0.404);
+    font-size: 62.5%;
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.general{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    width: 45rem;
+    background: transparent;
+    color: #fff;
+    border: 0.2rem solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 2rem rgba(0, 0, 0, .2);
+    border-radius: 30px;
+    padding: 2rem 3rem;
+    
+}
+
+.profile-pic{
+    width: 20rem;
+    height: 20rem;
+    border-radius: 50%;
+    display: block;
+    margin: 2rem auto;
+    filter: drop-shadow(0 0 0.75rem rgb(0, 0, 0));
+}
+
+.text{
+    font: caption;
+    font-size: x-large;
+    text-align: center;
+    color: rgba(55, 55, 56, 0.712);
+    margin: 1rem 0;
+    padding: 1rem;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+}
+
+.title{
+    font: bolder;
+    font-size: xx-large;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgba(117, 68, 140, 0.823);
+    text-shadow: 0.4rem 0.7rem 1rem rgba(131, 131, 131, 0.425);
+    margin: 10px 0;
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+}
+
+
+strong{
+    display: block;
+    text-align: center;
+    margin: 1rem 0;
+    padding: 1rem;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+}
+
+
+a{
+    display: block;
+    text-align: start;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: x-small;
+    text-shadow:  #fcfbfa 0.1rem 0 1rem;;
+    color: rgb(8, 8, 83);
+    margin: 1rem 0;
+    padding: 1rem;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+}
